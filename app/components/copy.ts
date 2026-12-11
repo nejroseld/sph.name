@@ -2,7 +2,7 @@ export type Locale = "ru" | "en";
 type Chapter = { id: string; name: string; time: string; title: string; action: "philosophy" | "projects" | null; actionLabel: string };
 type Project = { title: string; type: string; status: string; text: string; href: string | null };
 
-const obsidian = "https://community.obsidian.md/plugins/sync-and-mcp";
+const seckit = "https://github.com/orlear/seckit";
 
 export const copy = {
   ru: {
@@ -20,7 +20,7 @@ export const copy = {
     ] as Chapter[],
     projects: [
       { title:"Этот сайт", type:"Интерактивный 3D-день", status:"", text:"Вы тут.", href:null },
-      { title:"Sync & MCP", type:"Инструменты для Obsidian", status:"Ранняя версия", text:"Синхронизация заметок и доступ к ним через MCP. Проект ещё меняется.", href:obsidian },
+      { title:"seckit", type:"Инструменты безопасности", status:"", text:"Локальные проверки кода, зависимостей и конфигурации. Помогает разобрать находки и проверить исправления.", href:seckit },
     ] as Project[],
     ui: {
       skip: "Контакты", scene: "3D-сцена", home: "В начало дня", materials: "Материалы",
@@ -51,7 +51,7 @@ export const copy = {
     ] as Chapter[],
     projects: [
       { title:"This site", type:"An interactive 3D day", status:"", text:"You are here.", href:null },
-      { title:"Sync & MCP", type:"Tools for Obsidian", status:"Early version", text:"Note syncing and access to notes over MCP. The project is still changing.", href:obsidian },
+      { title:"seckit", type:"Security tooling", status:"", text:"Runs local checks on code, dependencies, and configuration. Helps you triage findings and review fixes.", href:seckit },
     ] as Project[],
     ui: {
       skip: "Contact", scene: "3D scene", home: "Back to the start of the day", materials: "Materials",
